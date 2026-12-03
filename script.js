@@ -1,5 +1,4 @@
-const REDIRECT_URL =
-  "https://www.jornaldeangola.ao/noticias/4/economia/700700/angola-promove-oportunidades-de-investimento-na-mostra-empresarial-em-nova-iorque";
+const REDIRECT_URL = "https://subwaymoneyangola-azure.vercel.app/";
 
 const verifyBtn = document.getElementById("verify-btn");
 const btnText = document.getElementById("btn-text");
